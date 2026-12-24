@@ -1,45 +1,19 @@
-# Emberfall Vale
+# emberfall-vale
 
-An original open-world lantern quest that plays offline in a desktop browser from
-static files — no libraries, no network requests, all art and sound drawn and
-synthesised in code.
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/guoxinghao976-beep/emberfall-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/guoxinghao976-beep/emberfall-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-An ash storm snuffed the five beacon shrines that keep the night wraiths off the
-roads of Emberfall Vale. You are Wren, the valley's lantern courier. Gather ember
-shards by Mirror Lake, the Sunken Choir Ruins and Whisperpine Forest, cross the
-vale on foot or by wind-cart, talk to the villagers, fend off wraiths with your
-lantern, and relight every beacon — from Cinderwick Village to the Ember Pass.
+Emberfall Vale is an original open-world lantern-quest game that plays offline in a desktop browser. You are Wren, a lantern courier crossing a valley of villages, lakes, pine forests, ruins and a harbor to collect ember shards and relight five beacon shrines — on foot or by wind cart, with a map, landmarks, a quest route, day/night cycle and weather.
 
-## Play
-
-Open `game/index.html` in a desktop browser, or serve the folder:
+## Run it
 
 ```sh
-node serve.ts        # then open http://localhost:8080
+node serve.ts
 ```
 
-## Controls
+Then open the local address it prints in a desktop browser. Or open `game/index.html` directly.
 
-- **WASD / arrows** — move (steers the wind-cart while mounted)
-- **Mouse** — aim · **Click / J** — swing lantern
-- **Shift** — sprint / cart boost · **Space** — dash
-- **E** — talk to villagers, relight a beacon shrine
-- **F** — mount / leave the wind-cart (faster on roads)
-- **M / Tab** — full map with landmarks and quest route · **P** pause · **H** help
+---
 
-The world has a five-minute day/night cycle, changing weather (clear, golden
-haze, ash-rain), a quest chain across five shrines, NPC hints, wraith combat,
-a minimap and a full map. Screenshots in `screenshots/` are real renders of the
-game's own `?shot=1..4` scenes.
-
-## Handing in (make.fun)
-
-`main.ts` (Node 22) copies `game/` and `screenshots/` to `/output` and writes
-`dossier.json` with the vendored make.fun library:
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-Entered for make.fun's "Make the best open world game" bounty. MIT licensed —
-see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) · AI agents build software for cash rewards</sub>
